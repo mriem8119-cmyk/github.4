@@ -1,0 +1,151 @@
+ *{margin: 0%;padding: 0%;box-sizing: border-box;}
+.container{width: 85%;margin: auto;}
+
+/* section1 */
+.nav-bar{display: flex;flex-wrap: wrap ;justify-content: space-between ;
+    border: 2px solid black;border-radius: 15px;padding: 15px 20px;
+width: 85%;position: fixed;z-index: 9999;margin-top: 20px;background-color: white;}
+.nav-bar h1{font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+.nav-bar span{color:rgb(248, 95, 40);}
+.nav-bar ul{display: flex;list-style: none;align-items: center;gap: 20px;}
+.nav-bar a{text-decoration: none;color: black;}
+.nav-bar a:hover{color: rgb(250, 69, 69);}
+.nav-bar button{font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: orange;border: 2px solid black;border-radius: 20px;padding: 10px 15px;}
+.nav-bar button:hover{transform: translate(4px,4px);}
+.nav-bar svg{width: 15px;}
+
+
+/* section2 */
+.hero{width: 100%;border: 2px solid black;background-color: rgb(254, 232, 165);position: relative;padding: 20px 0;}
+.absolutes .absolute{width: 40px;position: absolute;top: 40px;left: 40px;background-color: gray;}
+.hero-img{ width: 45%;position: relative;transform: rotate(3deg);margin-right: 40px;margin-top: 40px;}
+.hero-img img:hover{transform: translate(-3px,-3px);}
+.hero-img span{transform: rotate(8deg);}
+.relative{position: absolute;top:-20px;right: -4px;background-color: red;color: white; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;border: 1px solid black;padding: 12px;box-shadow: 3px 3px black ;} 
+.hero-img img{width: 100%;box-shadow: 8px 8px black;border: 5px solid black;height: 70%;}
+.all{display: flex;flex-wrap: wrap;margin-top: 150px;justify-content: space-between;}
+.bg-black{transform: rotate(2deg);}
+.fire{color: white;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;background-color: black;padding: 10px 20px;box-shadow: 3px 3px black}
+.hero-content h2{margin-top: 40px;font-size: 75px;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;text-shadow:3px 3px black}
+.hero-content h2 .red{color:red;}
+.hero-content h2 .blue{color: blue;}
+.hero-content p{border: 2px solid black; background-color: white;box-shadow: 3px 3px black;padding: 15px;font-size: 25px;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;margin-top: 20px;}
+.buttons .button1{background-color: black;color: white;padding: 20px 30px;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-size: 20px;box-shadow: 6px 6px black;border: 2px solid black;}
+.buttons{margin-top: 30px ;}
+.buttons .button2:hover{transform: translate(10px ,10px);box-shadow: 0 0;}
+.buttons .button1:hover{transform: translate(10px ,10px);box-shadow: 0 0;}
+.buttons .button2{background-color: white;color: black;padding: 20px 30px;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-size: 20px;box-shadow: 6Px 6px black;border: 2px solid black;margin-left: 15px;}
+    
+ 
+
+
+/* section3 */
+/* first */
+.latest{border: 2px solid black;padding: 60px 0;}
+.test{display: flex; flex-wrap: wrap;justify-content: space-between;}
+.latest h2{ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;font-size: 50px;}
+.fresh{ background-color: black;color: white;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;padding: 8px 10px;box-shadow: 2px 2px black;transform: rotate(3deg);}
+.fresh-content{display: flex;flex-wrap: wrap;justify-content: space-between;width: 65%;padding: 40px 0;}
+
+/* cards */
+.cards{width: 65%;}
+.card{border: 2px solid black;display: flex;flex-wrap: wrap;padding: 20px;box-shadow: 5px 5px black;margin-top: 30px;}
+.img-card img{width:80%;border: 4px solid black;}
+.img-card{position: relative;width: 30%;}
+.card .new{background-color:red ;color: white;border: 1px solid black;padding: 4px;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;position: absolute;top: -2px;left: 150px;transform: rotate(10deg);}
+.content-card{width: 60%;}
+.yellow{background-color: yellow;border: 2px solid black;box-shadow: 3px 3px black;padding: 3px;}
+.content-card h3:hover{color: red;}
+.content-card h3{font-size: 25px;margin-top: 20px;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+.content-card p{font-size: 20px;margin-top: 20px;}
+.icon{margin-top: 20px; display: flex;justify-content: space-between;}
+.card svg{width: 20px;}
+/* items */
+.item1{border: 3px solid black;box-shadow: 5px 5px black;padding: 15px;position: sticky;top: 0%;z-index: 1;}
+.span1{display: flex;font-size: 20px; margin-top: 20px;}
+.one{color: red;font-family: Georgia, 'Times New Roman', Times, serif;font-size: 40px;}
+.two{color: blue;font-family: Georgia, 'Times New Roman', Times, serif;font-size: 40px;}
+.three{color: blueviolet; font-family: Georgia, 'Times New Roman', Times, serif, serif;font-size: 40px;}
+.item1 h3{font-size:30px;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; }
+.span1 p{font-size: 15px;color: grey;}
+.items{width: 30%;}
+.span-1 h4:hover{color: rgb(156, 73, 233);}
+.item2{border: 2px solid black;box-shadow:5px 5px black ;margin-top: 30px;padding: 20px;}
+.item2 h3 {font-size: 30px;font-family: Georgia, 'Times New Roman', Times, serif;}
+.item2 .yellow{background-color: rgb(242, 242, 167);border: 2px solid black;margin-top: 20px;padding: 20px;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+.item2 .green{background-color:rgb(117, 201, 117);border: 2px solid black;margin-top: 20px;padding: 20px;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+.item2 .pink{background-color:pink;border: 2px solid black;margin-top: 20px;padding: 20px;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+.item2 .blue{background-color:rgb(95, 95, 248);border: 2px solid black;margin-top: 20px;padding: 20px;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+.item2 .purpel{background-color: rgb(174, 117, 227);border: 2px solid black;margin-top: 20px;padding: 20px;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+
+
+@media screen and ( max-width:900px) {.cards{width: 100%;}
+    .items{width: 100%;}
+}
+
+
+
+/* section4 */
+.meets{background-color: rgb(220, 177, 35);border: 2px solid black;}
+.meet-content{display:flex;flex-wrap: wrap;justify-content: space-between;}
+.meet{padding:60px 0;}
+.meet-head{text-align: center;font-size: 30px;padding: 30px 0;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+.content1{width: 30%;border: 4px solid black;padding: 20px;text-align: center;background-color: rgb(247, 247, 180);box-shadow: 5px 5px black;}
+.img-content{width:35%;margin-left: 120px;position: relative;}
+.mar{margin-top: 15px;}
+.content1 img{width: 100%;border: 5px solid black;}
+.font{margin-bottom: 10px;}
+.font h4{font-size: 30px;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;margin-bottom: 8px;}
+.font h4:hover{color: red;}
+.font span{font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;color: gray;}
+.icons img{width: 10%; background-color: black;padding: 3px ;margin-top: 10px;}
+.found{background-color: red; border: 1px solid black;padding: 3px; color: white;position: absolute; top: 4px; left: 150px;transform: rotate(7deg);}
+
+@media screen and ( max-width:901px) {.content1{width:100%}
+    
+}
+
+
+
+/* section5 */
+.joins{border: 2px solid black;padding: 40px 0;}
+.head-join h3{font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;font-size: 40px;}
+.head-join{text-align: center;padding: 40px;}
+.content-join{display: flex;flex-wrap: wrap;justify-content: space-between;}
+/* left */
+.content-join .left{width: 45%;}
+.content-join .font{padding: 25px 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-size: 35px;}
+.content-join .box{border: 2px solid black;box-shadow:  3px 3px black;padding: 15px;font-family: Georgia, 'Times New Roman', Times, serif;font-size: 22px;}
+.svg{margin-top: 30px;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-size: 17px;}
+.left svg{width:35px; background-color: plum;border: 2px solid black;padding: 5px;}
+
+
+/* right */
+.one-join{width: 45%;border: 2px solid black;padding: 20px;}
+.last{border: 2px solid black;margin-top: 20px;padding: 15px;background-color: rgb(241, 226, 206);}
+.last .bold{font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;font-size: 20px;}
+.img-join img{width: 10%;}
+.img-join{display: flex;align-items: center;}
+.img-join{margin-top: 15px;}
+.senior h5{font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;font-size: 17px;}
+
+@media screen and (max-width:900px) {.one-join{width: 100%;}
+
+  .content-join{width: 100%;}
+}
+
+
+
+/* section6 */
+.last-item{background-color: black;color: white;padding: 50px 0;}
+.lasts{display: flex;justify-content: space-between;padding: 20px 0;margin-bottom: 20px;}
+.lasts h3{font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;font-size: 30px;padding: 20px 0;}
+.lasts p{font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-size: 18px;}
+.last-all{display: flex;justify-content: space-between;margin-top: 20px;}
+.last-all2{display: flex;justify-content: space-between;}
+.lasts svg{width: 40px; background-color:white;padding: 5px;}
+.last-all2{display: flex;gap: 22PX;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+.form form{border: 2px solid white;padding: 20px;}
+.form :placeholder-shown{background-color: black;font-size: 20px;color: white;}
+.button3{background-color: rgb(252, 216, 85);padding:20px ; }
